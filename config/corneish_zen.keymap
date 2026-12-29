@@ -24,7 +24,7 @@
       label = "QWERTY";
       bindings = <
 QWERTY_LAYER
-&none     &lt _NAVI SPACE &lt _NUMBER ESC    &lt _MOUSE RET  &lt _SYMBOL BSPC   &none
+&kp RALT  &kp SPACE  &lt _NUMBER ESC    &lt _NAVI RET  &kp  BSPC   &mo _SYMBOL
       >;
     };
 
@@ -40,7 +40,7 @@ NAVI_LAYER
       label = "SYMBOL";
       bindings = <
 SYMBOL_LAYER
-&trans  &trans  &trans    &trans  &trans  &trans
+&kp LGUI  &kp LALT  &kp LCTRL    &trans  &trans  &trans
       >;
     };
 
@@ -48,7 +48,7 @@ SYMBOL_LAYER
       label = "NUMBER";
       bindings = <
 NUMBER_LAYER
-&trans  &trans  &trans    &trans  &trans  &trans
+&trans  &trans  &trans    &trans  &kp KP_N0  &kp KP_DOT
       >;
     };
 
