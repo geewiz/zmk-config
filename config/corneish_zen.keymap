@@ -32,7 +32,7 @@ QWERTY_LAYER
       label = "NAVI";
       bindings = <
 NAVI_LAYER
-&none  &none  &none    &trans  &none  &none
+&none  &none  &trans    &trans  &none  &none
       >;
     };
 
@@ -48,7 +48,7 @@ SYMBOL_LAYER
       label = "NUMBER";
       bindings = <
 NUMBER_LAYER
-&none  &none  &trans    &none  &kp KP_N0  &kp KP_DOT
+&none  &none  &trans    &trans  &kp KP_N0  &kp KP_DOT
       >;
     };
 
